@@ -23,8 +23,7 @@
     padding: 190px 7% 110px;
     overflow: hidden;
     background-color: #09275f;
-    background-image: linear-gradient(rgba(7, 10, 25, 0.34), rgba(7, 10, 25, 0.34)),
-        url("../images/hero-image.webp");
+    background-image: linear-gradient(rgba(7, 10, 25, 0.34), rgba(7, 10, 25, 0.34)),url("../images/hero-image.webp");
     background-size: 100% auto;
     background-position: center top;
     background-repeat: no-repeat;
@@ -42,14 +41,6 @@
     font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.14em;
-}
-
-.eyebrow-line {
-    display: inline-block;
-    width: 28px;
-    height: 1px;
-    margin: 0 10px 4px 0;
-    background: var(--blue);
 }
 
 .hero h1,

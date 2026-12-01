@@ -9,7 +9,7 @@
     --ink: #111315;
     --paper: #f4f1e9;
     --paper-deep: #e9e5db;
-    --blue: #397df5;
+    --blue: #2773f7;
     --muted: #686b6b;
     --font-head: "Space Grotesk",sans-serif;
     --font-body: "DM Sans",sans-serif;
@@ -125,6 +125,13 @@ a {
 .eyebrow,
 .project-number {
     color: var(--blue);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.eyebrow2 {
+    color: var(--paper);
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -323,6 +330,14 @@ a {
 
 .back-top {
     letter-spacing: 1px;
+}
+
+.eyebrow-line {
+    display: inline-block;
+    width: 28px;
+    height: 1px;
+    margin: 0 10px 4px 0;
+    background: var(--blue);
 }
 
 @media (max-width:850px) {
